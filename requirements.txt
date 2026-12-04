@@ -1,0 +1,15 @@
+# Core image processing (starter pipeline runs with just opencv-python + numpy)
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Plotting, quality metrics (PSNR/SSIM), and batch utilities
+matplotlib>=3.7.0
+scikit-image>=0.21.0
+scipy>=1.11.0
+tqdm>=4.66.0
+
+# Optional: deep learning comparison (Zero-DCE / YOLOv8 on raw vs enhanced images)
+# torch>=2.1.0
+# torchvision>=0.16.0
+# ultralytics>=8.0.0

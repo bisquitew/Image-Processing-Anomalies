@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large external datasets (keep curated samples in dataset/raw/)
+dataset/external/
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Generated output images (uncomment if you want to commit sample results)
+results/*
+!results/.gitkeep
